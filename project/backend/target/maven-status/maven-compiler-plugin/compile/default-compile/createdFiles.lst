@@ -1,0 +1,10 @@
+com\Bookstore\Ecomerce\project\Entity\Category.class
+com\Bookstore\Ecomerce\project\Entity\Book.class
+com\Bookstore\Ecomerce\project\Entity\Cart.class
+com\Bookstore\Ecomerce\project\Sevice\UserService.class
+com\Bookstore\Ecomerce\project\Entity\User.class
+com\Bookstore\Ecomerce\project\Repository\CategoryRepository.class
+com\Bookstore\Ecomerce\project\Repository\CartRepository.class
+com\Bookstore\Ecomerce\project\Repository\UserRepository.class
+com\Bookstore\Ecomerce\project\Controller\AuthController.class
+com\Bookstore\Ecomerce\project\Repository\BookRepository.class
